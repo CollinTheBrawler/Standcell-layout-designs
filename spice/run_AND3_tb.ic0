@@ -1,0 +1,23 @@
+* "simulator" "PrimeSim HSPICE"
+* "version" "U-2023.03-SP2 linux64"
+* "format" "HSP"
+* "rundate" "16:47:20 02/17/2026 "
+* "netlist" "run_AND3_tb.sp "
+* "runtitle" "*** run_and3 file"
+* time =    0.            
+* temperature =   70.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc=   1.0000p       
+.nodeset
++ a =   0.            
++ b =   0.            
++ c =   0.            
++ out = 308.7382n       
++ vdd = 800.0000m       
++ vss =   0.            
++ y = 799.9974m       
++ xi0.net1 = 800.0000m       
++ xi0.net2 =  53.8317m       
++ xi0.net3 =  16.7727m       
+***   END: Saved Operating Point ***                     

@@ -1,0 +1,104 @@
+Graph:Select Graph0
+Graph:DSel 0
+Graph:DSel
+ScopeSigMgr:loadpffile /home/zhan9673/tsmcN16_zhan9673/VD2_proj1/spice/output/run_AND3.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 232x342+1280+540
+pf:read PF:1 v(out)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+Graph:DSel
+Graph:Select Graph0
+Graph axisconfig {AxisY(0,0) AxisX(0)} -range {{703.23222609147u -928.38830872474u} {26.066n 39.7389n}}
+Graph:DSel
+pf:read PF:1 v(a)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+Graph:DSel
+Graph:Select Graph0
+Graph axisconfig {AxisX(0) AxisY(0,0) AxisY(1,0)} -range {all all all} -zoomed {0 0 0}
+Graph:DSel
+Graph axisconfig {AxisY(1,0) AxisX(0)} -range {{0.88385288354708 -0.0067434163641322} {30.1679n 41.1062n}}
+Graph:DSel
+Graph axisconfig {AxisY(1,0) AxisX(0)} -range {{0.93021864510791 -0.18204300780035} {38.15464792n 40.40308767n}}
+Graph:DSel
+pf:read PF:1 v(b)
+# WF:1:3
+Graph addsignal WF:1:3 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal2
+wm geometry .sigmgr._PF:1 232x342+1270+533
+wm geometry .sigmgr._PF:1 232x342+1253+538
+wm geometry .sigmgr._PF:1 232x342+1213+550
+wm geometry .sigmgr._PF:1 232x342+1169+558
+wm geometry .sigmgr._PF:1 232x342+1127+562
+wm geometry .sigmgr._PF:1 232x342+1102+567
+wm geometry .sigmgr._PF:1 232x342+1062+567
+wm geometry .sigmgr._PF:1 232x342+988+567
+wm geometry .sigmgr._PF:1 232x342+924+567
+wm geometry .sigmgr._PF:1 232x342+860+567
+wm geometry .sigmgr._PF:1 232x342+806+567
+wm geometry .sigmgr._PF:1 232x342+780+567
+wm geometry .sigmgr._PF:1 232x342+776+567
+wm geometry .sigmgr._PF:1 232x342+773+567
+wm geometry .sigmgr._PF:1 232x342+769+567
+wm geometry .sigmgr._PF:1 232x342+768+567
+wm geometry .sigmgr._PF:1 232x342+767+567
+wm geometry .sigmgr._PF:1 232x342+765+567
+wm geometry .sigmgr._PF:1 232x342+761+567
+wm geometry .sigmgr._PF:1 232x342+760+567
+wm geometry .sigmgr._PF:1 232x342+759+567
+wm geometry .sigmgr._PF:1 232x342+757+567
+wm geometry .sigmgr._PF:1 232x342+756+569
+wm geometry .sigmgr._PF:1 232x342+755+570
+wm geometry .sigmgr._PF:1 232x342+754+571
+pf:read PF:1 v(c)
+# WF:1:4
+Graph addsignal WF:1:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal3
+pf:read PF:1 v(vdd)
+# WF:1:5
+Graph addsignal WF:1:5 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal4
+pf:read PF:1 v(vss)
+# WF:1:6
+Graph addsignal WF:1:6 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal5
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal5 add
+# Signal5
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal4 add
+# Signal4
+Graph delsignal selected
+Graph:DSel
+ScopeSigMgr:Reload 0 {{(1) run_AND3.tr0}}
+Mdi:Resize 779 572
+Mdi:Move 5 5
+wm geometry .sigmgr 376x204+516+193
+wm geometry .sigmgr 376x204+568+193
+wm geometry .sigmgr 376x204+656+193
+wm geometry .sigmgr 376x204+770+193
+wm geometry .sigmgr 376x204+886+193
+wm geometry .sigmgr 376x204+982+187
+wm geometry .sigmgr 376x204+1054+183
+wm geometry .sigmgr 376x204+1132+183
+wm geometry .sigmgr 376x204+1169+183
+wm geometry .sigmgr 376x204+1199+183
+wm geometry .sigmgr 376x204+1221+183
+wm geometry .sigmgr 376x204+1236+183
+wm geometry .sigmgr 376x204+1245+183
+wm geometry .sigmgr 376x204+1246+183
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal9 add
+# Signal9
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal8 add
+# Signal8
+Graph delsignal selected
+Graph:DSel
